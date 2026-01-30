@@ -1,0 +1,66 @@
+body {
+    background-color: rgb(243, 248, 253);
+
+}
+
+.Benner {
+    background-color: rgb(35, 88, 185);
+    height: 100px;
+}
+
+#heading {
+    display: flex;
+    text-align: center;
+
+    justify-items: center;
+    color: white;
+    margin-left: 200px;
+}
+
+#Paragraph {
+    display: flex;
+    text-align: center;
+    font-size: large;
+    justify-items: center;
+    color: white;
+    margin-left: 200px;
+}
+
+.order_list {
+    display: flex;
+    gap: 100px;
+}
+
+.table {
+    display: flex;
+    gap: 100px;
+}
+
+#submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-items: center;
+    background-color: rgb(58, 110, 224);
+    border: none;
+    border-radius: 5px;
+    margin-left: 250px;
+    size: 50px;
+    padding: 12px;
+    width: 120px;
+    font-size: 25px;
+    color: white;
+
+}
+
+#submit :hover {
+    background-color: green;
+    size: 50px;
+    width: 50px;
+    height: 80px;
+}
+
+#image {
+    width: 300px;
+    height: 300px;
+}
